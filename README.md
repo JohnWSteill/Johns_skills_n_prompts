@@ -39,8 +39,6 @@ the clearest record here of how I build and verify agent systems.
   the model across six leverage axes, built to counter self-preference bias.
 - `prompts/project_coach.prompt.md`: a project-doc design prompt (two-reader model, plus
   minimum-viable-scope versus later-milestone discipline).
-- `skills/grill-with-docs/`: a skill that stress-tests a plan against a domain model and records the
-  decisions as ADRs.
 - `ai_drills/workflow_patterns.md` and `ai_drills/quota_aware_ultracode.md`: a workflow-pattern
   taxonomy and a token-budgeting discipline for long multi-agent runs.
 

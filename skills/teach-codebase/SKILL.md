@@ -6,9 +6,8 @@ description: >-
   pipeline with adversarial verification at two points. TRIGGER when the user wants a real
   teaching artifact for a specific codebase: a deep-dive tutorial, an onboarding doc, or
   "explain how this subsystem/repo works" rendered as a shareable HTML file. SKIP for a quick
-  verbal explanation (just answer), for research with no codebase (that is deep-research), for
-  stress-testing a plan against docs (that is grill-with-docs), or for hand-editing an existing
-  tutorial.
+  verbal explanation (just answer), for research with no codebase (that is deep-research), or for
+  hand-editing an existing tutorial.
 ---
 
 # teach-codebase
